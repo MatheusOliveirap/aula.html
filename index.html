@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Torcedores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Cadastro de Torcedores </h1>
+
+        <p>
+            Faça parte da torcida da Seleção Brasileira e demonstre seu apoio rumo ao Hexa!
+        </p>
+
+        <form>
+
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" required>
+
+            <label for="data">Data de Nascimento</label>
+            <input type="date" id="data" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" required>
+
+            <label for="pais">País</label>
+            <input type="text" id="pais" required>
+
+            <label for="jogador">Jogador Favorito</label>
+            <select id="jogador" required>
+
+                <option value="">Selecione um jogador</option>
+
+                <optgroup label="Goleiros">
+                    <option>Alisson</option>
+                    <option>Ederson</option>
+                    <option>Weverton</option>
+                </optgroup>
+
+                <optgroup label="Defensores">
+                    <option>Marquinhos</option>
+                    <option>Gabriel Magalhães</option>
+                    <option>Roger Ibañez</option>
+                    <option>Alexsandro</option>
+                    <option>Danilo</option>
+                    <option>Vanderson</option>
+                    <option>Wesley</option>
+                    <option>Douglas Santos</option>
+                </optgroup>
+
+                <optgroup label="Meio-campistas">
+                    <option>Casemiro</option>
+                    <option>Bruno Guimarães</option>
+                    <option>Lucas Paquetá</option>
+                    <option>Andreas Pereira</option>
+                    <option>Andrey Santos</option>
+                    <option>Gerson</option>
+                </optgroup>
+
+                <optgroup label="Atacantes">
+                    <option>Vinícius Júnior</option>
+                    <option>Raphinha</option>
+                    <option>Neymar Jr.</option>
+                    <option>Endrick</option>
+                    <option>Antony</option>
+                    <option>Matheus Cunha</option>
+                    <option>Igor Thiago</option>
+                    <option>Rayan</option>
+                    <option>Savinho</option>
+                </optgroup>
+
+            </select>
+
+            <label for="mensagem">Mensagem para a Seleção</label>
+            <textarea id="mensagem" rows="4"></textarea>
+
+            <button type="submit">Enviar Cadastro</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
